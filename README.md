@@ -1,6 +1,40 @@
-# Starter Template
+# C/C++ Template
 
-A clean, reusable GitHub template for bootstrapping new projects — skip the boilerplate and start building.
+A simple and reusable C/C++ project template using modern CMake.
+
+## Requirements
+
+- CMake 3.25+
+- Ninja
+- GCC / Clang / MSVC
+
+## Build
+
+**Debug**
+
+```bash
+cmake --preset debug
+cmake --build --preset debug
+```
+
+**Debug with Tests**
+
+```bash
+cmake --preset debug-test
+cmake --build --preset debug-test
+ctest --preset debug-test
+```
+
+**Release**
+
+```bash
+cmake --preset release
+cmake --build --preset release
+```
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Please also read the [Code of Conduct](CODE_OF_CONDUCT.md) and the [Security Policy](SECURITY.md).
 
 ## License
 
