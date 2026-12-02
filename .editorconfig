@@ -1,0 +1,63 @@
+# EditorConfig
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 2
+
+# C / C++
+[*.{c,cc,cpp,cxx,h,hh,hpp,hxx}]
+indent_size = 2
+
+# Python
+[*.py]
+indent_size = 4
+
+# JavaScript / TypeScript
+[*.{js,jsx,ts,tsx,mjs,cjs}]
+indent_size = 2
+
+# JSON
+[*.json]
+indent_size = 2
+
+# YAML
+[*.{yml,yaml}]
+indent_size = 2
+
+# HTML / CSS
+[*.{html,css,scss,less}]
+indent_size = 2
+
+# Markdown
+[*.md]
+trim_trailing_whitespace = false
+max_line_length = 100
+
+# Shell scripts
+[*.{sh,bash,zsh}]
+indent_size = 2
+
+# PowerShell
+[*.ps1,*.psm1,*.psd1]
+indent_size = 2
+
+# Makefile
+[Makefile]
+indent_style = tab
+
+# Windows batch
+[*.bat]
+end_of_line = crlf
+
+# Git configuration
+[*.gitconfig]
+indent_size = 2
+
+# Ignore generated / binary files
+[*.{png,jpg,jpeg,gif,ico,pdf,zip,exe,dll,so,bin}]
+insert_final_newline = false
